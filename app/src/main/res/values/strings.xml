@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Trubble</string>
+    <string name="app_tagline">Music. Videos. Everything You Love.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_premium">Premium</string>
+</resources>

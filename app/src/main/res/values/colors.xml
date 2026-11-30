@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#09090B</color>
+    <color name="cloud_white_bg">#09090B</color>
+    <color name="pure_white">#FAFAFA</color>
+    <color name="cloud_blue">#6366F1</color>
+    <color name="cloud_blue_deep">#818CF8</color>
+    <color name="slate_ink">#FAFAFA</color>
+</resources>

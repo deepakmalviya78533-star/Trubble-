@@ -1,0 +1,6 @@
+{
+  "name": "Trubble",
+  "description": "Music. Videos. Everything You Love. Premium Light Purple music and music-video streaming app with live online catalog, Audio/Video player switching, background Media3 playback, playlists, notifications, and Trubble Plus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
